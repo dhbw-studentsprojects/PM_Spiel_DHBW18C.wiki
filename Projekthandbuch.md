@@ -2,7 +2,7 @@
 **Lehrveranstaltung:** Vorlesung Anwendungsprojekt  
 **Kurs:** INF18C  
 **Hochschuldozent:** Herbert Osterrieder  
-**Projektleiter:** Justus Wittop (Stellv. Sinan Yulttdur und Maximilian Zinke)  
+**Projektleiter:** Sinan Yulttdur (Stellv. Maximilian Zinke)  
 **Projektteammitglieder:** Gesamter Kurs INF18C  
 **Version:** 1.0  
 
