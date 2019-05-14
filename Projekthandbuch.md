@@ -18,7 +18,7 @@
 **Projektauftraggeber/in:** Herbert Osterrieder  
 **Projektleiter:** Justus Wittop (Stellv. Sinan Yulttdur und Maximilian Zinke)  
 **Projektteammitglieder:**   
-* Team 1 (Lisa, Max, Sinan, Justus, David)
+* Team 1 (Lisa, Max, Sinan, Justus, Daniel)
 * Team 2 (Noah, Robert, Alireza, Lara, Roman, Yannik, Bastiane)
 * Team 3 (Antonia, Nora, Lucas, Krister, Brian, Richard, Joshua)
 * Team 4 (Nicolas, Marvin, Rene, Paul, Carl, Robin, Markus, Kevin)
